@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  #inicio,
+  #apartamento,
+  #galeria,
+  #ubicacion,
+  #planes,
+  #reservas {
+    scroll-margin-top: 80px;
+  }
+
+  @media (min-width: 768px) {
+    #inicio,
+    #apartamento,
+    #galeria,
+    #ubicacion,
+    #planes,
+    #reservas {
+      scroll-margin-top: 96px;
+    }
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: #232323;
+    background-color: #faf8f2;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cormorant Garamond', serif;
+    color: #232323;
+  }
+
+  .heading-brand {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+  }
+
+  .subheading-elegant {
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  .button-text {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+  }
+
+  ::selection {
+    background-color: #295a7a;
+    color: #faf8f2;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 font-semibold rounded-lg transition-all duration-200;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #295a7a;
+    color: #faf8f2;
+  }
+
+  .btn-primary:hover {
+    background-color: #1f4157;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(41, 90, 122, 0.2);
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 font-semibold rounded-lg transition-all duration-200 border;
+    font-family: 'Montserrat', sans-serif;
+    border-color: #295a7a;
+    color: #295a7a;
+    background-color: transparent;
+  }
+
+  .btn-secondary:hover {
+    background-color: #295a7a;
+    color: #faf8f2;
+  }
+}
